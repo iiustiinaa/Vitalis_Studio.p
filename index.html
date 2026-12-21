@@ -14,7 +14,7 @@
   <style>
     body {
       background-color: rgb(170, 193, 212);
-      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
       padding-top: 70px;
     }
 
@@ -88,7 +88,7 @@
     }
 
     .foto {
-      width: 100%;
+      width: auto;
       height: 320px;
       object-fit: cover;
       border-radius: 1rem
@@ -100,11 +100,13 @@
       display: inline-block;
 
     }
-.fotoicon{
-  height: 20px;
+
+    .fotoicon {
+      height: 20px;
       width: auto;
       display: inline-block;
-}
+    }
+
     .ordine {
       text-align: center;
     }
@@ -116,69 +118,62 @@
     .card {
       flex: 1;
     }
+
+    .fotodesprenoi {
+      max-width: 100%;
+      height: auto;
+    }
   </style>
 </head>
 
 <body>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <h1 class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">Vitalis Studio | Fitness și yoga</h1>
+  <h1 id="Acasa" class="shadow-lg p-3 mb-5 bg-body-tertiary rounded border3">Vitalis Studio | Fitness și yoga</h1>
 
 
-  <nav class="navbar navbar-expand-lg bg-light sticky-top">
-
-    <div class="container-fluid navbar fixed-top bg-body-tertiary">
-      <a class="navbar-brand" href="#"><a href="index.html" class="logo">
-          <img src="mandala-4168277_1280.png" alt="Sala de fitness">
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" href="#Despre noi">Despre noi</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#Activitati">Activitati</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#Antrenori">Antrenori</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#Abonamente">Abonamente</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#Program">Program</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#Contact">Contact</a>
-            </li>
-          </ul>
-        </div>
+  <nav class="navbar navbar-expand-lg bg-light fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand logo" href="index.html">
+        <img class="img-fluid" src="mandala-4168277_1280.png" alt="Sala de fitness" style="height:50px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#Acasa">Acasa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Despre-noi">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Activitati">Activități</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Antrenori">Antrenori</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Abonamente">Abonamente</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Program">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+        </ul>
+      </div>
     </div>
   </nav>
 
 
 
   <header>
-    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div id="carouselExampleAutoplaying" class="carousel slide border3" data-bs-ride="carousel">
       <div class="carousel-inner overflow-auto">
         <div class="carousel-item  carousel-item img active">
-          <img src="yoga/class1.jpg" class="d-block w-100" alt="ttrei fete care se intind">
+          <img class="img-fluid d-block w-100" src="yoga/class1.jpg" alt="ttrei fete care se intind">
         </div>
         <div class="carousel-item">
-          <img src="yoga/class2.jpg" class="d-block w-100" alt="...">
+          <img src="yoga/class2.jpg" class="img-fluid d-block w-100" alt="...">
         </div>
         <div class="carousel-item">
-          <img src="yoga/class3.jpg" class="d-block w-100" alt="...">
+          <img src="yoga/class3.jpg" class="img-fluid d-block w-100" alt="...">
         </div>
         <div class="carousel-item">
-          <img src="yoga/class4.jpg" class="d-block w-100" alt="...">
+          <img src="yoga/class4.jpg" class="img-fluid d-block w-100" alt="...">
         </div>
         <div class="carousel-item">
-          <img src="yoga/session.jpg" class="d-block w-100" alt="...">
+          <img src="yoga/session.jpg" class="img-fluid d-block w-100" alt="...">
         </div>
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
@@ -197,179 +192,187 @@
 
 
   <main>
-    <section id="Despre noi" class="border2 mijloc">
-      <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
-        <div class="row g-5 align-items-center">
-          <div class="col-md-6 border2">
-            <h2>Despre noi</h2>
-            <p>La Echilibru Studio credem că mișcarea trebuie să te încarce, nu să te epuizeze. Aici poți ridica
-              greutăți dimineața și poți respira adânc seara, pe salteaua de yoga.</p>
-            <p>Nu contează dacă ești la primul antrenament sau te pregătești de ani buni. Începem de unde ești și
-              avansăm în ritmul tău.</p>
-          </div>
-          <div class="col-md-6"><img src="yoga/pose1.png" class="foto" alt="Grup de femei relaxându-se după o clasă">
-          </div>
-        </div>
-      </div>
-    </section>
+    <section id="Despre-noi" class="border3 mijloc">
+      <div class="container">
+        <div class="shadow-lg p-3 my-5 bg-body-tertiary rounded">
+          <div class="row g-4 align-items-center">
 
-    <section id="Activitati" class="border2 mijloc">
-      <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
-        <h2>Activități</h2>
-        <div class="row g-4">
-          <div class="col-sm-6 col-lg-3"><img src="fitness/training-828726_1280.jpg" class="img-fluid rounded-4 mb-3"
-              alt="Femeie lângă suportul de gantere">
-            <h3 class="h5"><i class="bi bi-lightning-charge"></i> Fitness</h3>
-            <p>Antrenamente de forță și cardio, cu aparate și greutăți libere.</p>
-          </div>
-          <div class="col-sm-6 col-lg-3"><img src="yoga/yoga-2959213_640.jpg" class="img-fluid rounded-4 mb-3"
-              alt="Siluetă în poziția copacului la apus">
-            <h3 class="h5"><i class="bi bi-flower1"></i> Yoga</h3>
-            <p>Hatha și Vinyasa pentru flexibilitate, postură și calm.</p>
-          </div>
-          <div class="col-sm-6 col-lg-3"><img src="yoga/pexels-photo-1308746.jpeg" class="img-fluid rounded-4 mb-3"
-              alt="Trei femei cu gantere pe mingi de fitness">
-            <h3 class="h5"><i class="bi bi-activity"></i> Pilates</h3>
-            <p>Exerciții controlate pentru un trunchi puternic și un spate sănătos.</p>
-          </div>
-          <div class="col-sm-6 col-lg-3"><img src="yoga/yoga1.jpg" class="img-fluid rounded-4 mb-3"
-              alt="Grup de femei meditând în aer liber">
-            <h3 class="h5"><i class="bi bi-people"></i> Clase de grup</h3>
-            <p>Energie, muzică bună și oameni care te motivează.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="Antrenori" class="border2 mijloc">
-      <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
-        <h2>Antrenori</h2>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="d-flex align-items-center gap-2">
-              <h3 class="h3 mb-0 pt-2">Gabriela</h3>
-              <img class="foto2" src="yoga.png" alt="pozitie yoga icon">
-            </div>
-            <img class="foto" src="yoga/yoga-woman1.jpg" alt="doamna care mediteaza">
-            <h4 class="h3">Instructor de yoga</h4>
-            <p>Îți arată cum să respiri corect și să ai răbdare cu propriul corp.</p>
-          </div>
-          <div class="col-md-4">
-            <div class="d-flex align-items-center gap-2">
-              <h3 class="h3 mb-0 pt-2">Eva</h3>
-              <img class="foto2" src="gym.png" alt="gantera icon">
-            </div>
-            <img class="foto" src="fitness/sport-2250970_640.jpg" alt="doamna care se incalzeste">
-            <h4 class="h3">Antrenoare de forță</h4>
-            <p>Pune tehnica pe primul loc, apoi greutatea.</p>
-          </div>
-          <div class="col-md-4">
-            <div class="d-flex align-items-center gap-2">
-              <h3 class="h3 mb-0 pt-2">Larisa</h3>
-              <img class="foto2" src="yoga-pose.png" alt=" pozitie yoga icon">
-            </div>
-            <img class="foto" src="yoga/yoga-2959226_1280.jpg" alt="doamna care se intinde">
-            <h4 class="h3">Instructor de pilates</h4>
-            <p>Specializată în postură și mobilitate pentru cei care stau mult la birou.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="Abonamente" class="border2 mijloc">
-      <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
-        <h2>Abonamente și servicii</h2>
-        <p>Alege varianta potrivită programului tău.</p>
-
-        <div class="row row-cols-1 row-cols-md-3 g-4">
-
-          <div class="col">
-            <article class="card h-100">
-              <img src="fitness/bright-close-up-color-221247.jpg" class="card-img-top"
-                alt="Șir de greutăți kettlebell în sala de forță">
-              <div class="card-body">
-                <span class="badge text-bg-success">Disponibil</span>
-                <h3 class="card-title h4 mt-2">Fitness lunar</h3>
-                <p class="card-text">Acces nelimitat în sala de forță și cardio.</p>
-                <p class="h5">180 lei / lună</p>
+            <div class="col-12 col-md-6">
+              <div class="border2">
+                <h2>Despre noi</h2>
+                <p>La Echilibru Studio credem că mișcarea trebuie să te încarce, nu să te epuizeze. Aici poți ridica
+                  greutăți dimineața și poți respira adânc seara, pe salteaua de yoga.</p>
+                <p>Nu contează dacă ești la primul antrenament sau te pregătești de ani buni. Începem de unde ești și
+                  avansăm în ritmul tău.</p>
               </div>
-            </article>
-          </div>
+            </div>
 
-          <div class="col">
-            <article class="card h-100">
-              <img src="yoga/dance-3134828_640.jpg" class="card-img-top"
-                alt="Mâini care rulează o saltea de yoga albastră ">
-              <div class="card-body">
-                <span class="badge text-bg-danger">Ofertă: -20%</span>
-                <h3 class="card-title h4 mt-2">Yoga</h3>
-                <p class="card-text">8 ședințe de grup, valabile 30 de zile.</p>
-                <p class="h5"><del>250</del> 200 lei / 8 ședințe</p>
-              </div>
-            </article>
-          </div>
+            <div class="col-12 col-md-6 text-center">
+              <img class="fotodesprenoi img-fluid rounded-4" src="yoga/pose1.png"
+                alt="Siluetă neagră a unei persoane în poziție de yoga, cu spatele arcuit">
+            </div>
 
-          <div class="col">
-            <article class="card h-100">
-              <img src="yoga/healthy-woman.jpg" class="card-img-top"
-                alt="Femeie făcând stretching în timpul unei clase">
-              <div class="card-body">
-                <span class="badge text-bg-warning">Locuri limitate</span>
-                <h3 class="card-title h4 mt-2">Antrenor personal</h3>
-                <p class="card-text">Ședință individuală de 60 de minute.</p>
-                <p class="h5">120 lei / ședință</p>
-              </div>
-            </article>
           </div>
-
         </div>
       </div>
     </section>
+  </main>
+
+  <section id="Activitati" class="border3 mijloc">
+    <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
+      <h2>Activități</h2>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3"><img src="fitness/training-828726_1280.jpg" class="img-fluid rounded-4 mb-3"
+            alt="Femeie lângă suportul de gantere">
+          <h3 class="h5"><i class="bi bi-lightning-charge"></i> Fitness</h3>
+          <p>Antrenamente de forță și cardio, cu aparate și greutăți libere.</p>
+        </div>
+        <div class="col-sm-6 col-lg-3"><img src="yoga/yoga-2959213_640.jpg" class="img-fluid rounded-4 mb-3"
+            alt="Siluetă în poziția copacului la apus">
+          <h3 class="h5"><i class="bi bi-flower1"></i> Yoga</h3>
+          <p>Hatha și Vinyasa pentru flexibilitate, postură și calm.</p>
+        </div>
+        <div class="col-sm-6 col-lg-3"><img src="yoga/pexels-photo-1308746.jpeg" class="img-fluid rounded-4 mb-3"
+            alt="Trei femei cu gantere pe mingi de fitness">
+          <h3 class="h5"><i class="bi bi-activity"></i> Pilates</h3>
+          <p>Exerciții controlate pentru un trunchi puternic și un spate sănătos.</p>
+        </div>
+        <div class="col-sm-6 col-lg-3"><img src="yoga/yoga1.jpg" class="img-fluid rounded-4 mb-3"
+            alt="Grup de femei meditând în aer liber">
+          <h3 class="h5"><i class="bi bi-people"></i> Clase de grup</h3>
+          <p>Energie, muzică bună și oameni care te motivează.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 
-    <section id="Program" class="border3 mijloc">
-      <h2 class="border2 ordine">Program</h2>
-      <div class="row g-4 border2">
-        <div class="col-lg-4 ordine">
-          <p>Sala este deschisă în fiecare zi.
-          <p>Pentru clasele de grup, rezervă-ți locul din timp.</p>
-          </p>
+  <section id="Antrenori" class="border3 mijloc">
+    <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
+      <h2>Antrenori</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2">
+            <h3 class="h3 mb-0 pt-2">Gabriela</h3>
+            <img class="foto2 img-fluid rounded-4 mb-3" src="yoga.png" alt="pozitie yoga icon">
+          </div>
+          <img class="foto img-fluid rounded-4 mb-3" src="yoga/yoga-woman1.jpg" alt="doamna care mediteaza">
+          <h4 class="h3">Instructor de yoga</h4>
+          <p>Îți arată cum să respiri corect și să ai răbdare cu propriul corp.</p>
         </div>
-        <div class="border rounded-3 overflow-auto shadow-lg p-3 mb-5 bg-body-tertiary rounded">
-          <table class="table table-borderless table-striped-columns">
-            <thead class="ordine">
-              <tr>
-                <th scope="col"><img class="foto2 mijloc" src="lotus.png" alt="lotus icon"></th>
-                <th scope="col">Zile</th>
-                <th scope="col">Sala</th>
-                <th scope="col">Yoga</th>
-              </tr>
-            </thead>
-            <tbody class="ordine">
-              <tr>
-                <th scope="row">.</th>
-                <td>Luni-Vineri</td>
-                <td>7:00-22:00</td>
-                <td>8:00-18:30</td>
-              </tr>
-              <tr>
-                <th scope="row">.</th>
-                <td>Sâmbătă</td>
-                <td>09:00–18:00</td>
-                <td>10:00</td>
-              </tr>
-              <tr>
-                <th scope="row">.</th>
-                <td>Duminică</td>
-                <td>09:00–14:00</td>
-                <td>11:00</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2">
+            <h3 class="h3 mb-0 pt-2">Eva</h3>
+            <img class="foto2" src="gym.png" alt="gantera icon">
+          </div>
+          <img class="foto img-fluid rounded-4 mb-3" src="fitness/sport-2250970_640.jpg"
+            alt="doamna care se incalzeste">
+          <h4 class="h3">Antrenoare de forță</h4>
+          <p>Pune tehnica pe primul loc, apoi greutatea.</p>
         </div>
-    </section>
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2">
+            <h3 class="h3 mb-0 pt-2">Larisa</h3>
+            <img class="foto2" src="yoga-pose.png" alt=" pozitie yoga icon">
+          </div>
+          <img class="foto img-fluid rounded-4 mb-3" src="yoga/yoga-2959226_1280.jpg" alt="doamna care se intinde">
+          <h4 class="h3">Instructor de pilates</h4>
+          <p>Specializată în postură și mobilitate pentru cei care stau mult la birou.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="Abonamente" class="border2 mijloc">
+    <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">
+      <h2>Abonamente și servicii</h2>
+      <p>Alege varianta potrivită programului tău.</p>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+          <article class="card h-100">
+            <img src="fitness/bright-close-up-color-221247.jpg" class="card-img-top"
+              alt="Șir de greutăți kettlebell în sala de forță">
+            <div class="card-body">
+              <span class="badge text-bg-success">Disponibil</span>
+              <h3 class="card-title h4 mt-2">Fitness lunar</h3>
+              <p class="card-text">Acces nelimitat în sala de forță și cardio.</p>
+              <p class="h5">180 lei / lună</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100">
+            <img src="yoga/dance-3134828_640.jpg" class="card-img-top"
+              alt="Mâini care rulează o saltea de yoga albastră ">
+            <div class="card-body">
+              <span class="badge text-bg-danger">Ofertă: -20%</span>
+              <h3 class="card-title h4 mt-2">Yoga</h3>
+              <p class="card-text">8 ședințe de grup, valabile 30 de zile.</p>
+              <p class="h5"><del>250</del> 200 lei / 8 ședințe</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100">
+            <img src="yoga/healthy-woman.jpg" class="card-img-top" alt="Femeie făcând stretching în timpul unei clase">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Locuri limitate</span>
+              <h3 class="card-title h4 mt-2">Antrenor personal</h3>
+              <p class="card-text">Ședință individuală de 60 de minute.</p>
+              <p class="h5">120 lei / ședință</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="Program" class="border3">
+    <h2 class="border2 ordine">Program</h2>
+    <div class="row g-4 align-items-center border2">
+      <div class="col-lg-4 ordine">
+        <p>Sala este deschisă în fiecare zi.
+        <p>Pentru clasele de grup, rezervă-ți locul din timp.</p>
+        </p>
+      </div>
+      <div class="border rounded-3 overflow-auto shadow-lg p-3 bg-body-tertiary rounded">
+        <table class="table table-borderless table-striped-columns">
+          <thead class="ordine">
+            <tr>
+              <th scope="col"><img class="foto2 mijloc" src="lotus.png" alt="lotus icon"></th>
+              <th scope="col">Zile</th>
+              <th scope="col">Sala</th>
+              <th scope="col">Yoga</th>
+            </tr>
+          </thead>
+          <tbody class="ordine">
+            <tr>
+              <th scope="row">.</th>
+              <td>Luni-Vineri</td>
+              <td>7:00-22:00</td>
+              <td>8:00-18:30</td>
+            </tr>
+            <tr>
+              <th scope="row">.</th>
+              <td>Sâmbătă</td>
+              <td>09:00–18:00</td>
+              <td>10:00</td>
+            </tr>
+            <tr>
+              <th scope="row">.</th>
+              <td>Duminică</td>
+              <td>09:00–14:00</td>
+              <td>11:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+  </section>
   </main>
 
 
@@ -378,39 +381,23 @@
       <div class="row g-4">
         <div class="col-md-4">
           <h2>Contact</h2>
-          <p>Str. Zorilor nr. 7, Cluj-Napoca</p><br><a href="tel:+40700000000">0700 000 000</a>
+          <p>Str. Zorilor nr. 7, Cluj-Napoca</p><br><a href="tel:+40700000000">0734673110</a>
           <br><a href="mailto:contact@example.com">vitalis.studio@fitness.com</a></p>
         </div>
         <div>
           <h5>Urmărește-ne</h5>
           <div class="row">
-          <img class="fotoicon" src="instagram.png" alt="instagram icon">
-          <img class="fotoicon" src="tik-tok.png" alt="tiktok icon">
-          <img class="fotoicon" src="facebook-logo-in-circular-shape.png" alt="facebook icon">
-          <img class="fotoicon" src="youtube.png" alt="youtube icon">
+            <img class="fotoicon" src="instagram.png" alt="instagram icon">
+            <img class="fotoicon" src="tik-tok.png" alt="tiktok icon">
+            <img class="fotoicon" src="facebook-logo-in-circular-shape.png" alt="facebook icon">
+            <img class="fotoicon" src="youtube.png" alt="youtube icon">
           </div>
-        
 
-
-
-
-
-
-
-        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
-            class="bi bi-facebook"></i></a>
-        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
-            class="bi bi-instagram"></i></a>
-        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i
-            class="bi bi-tiktok"></i></a>
-        <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i
-            class="bi bi-youtube"></i></a>
+          <div class="col-md-4">
+            <p>© 2026 Vitalis Studio. Toate drepturile rezervate.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-md-4">
-        <p>© 2026 Vitalis Studio. Toate drepturile rezervate.</p>
-      </div>
-    </div>
-    </div>
   </footer>
 
 
